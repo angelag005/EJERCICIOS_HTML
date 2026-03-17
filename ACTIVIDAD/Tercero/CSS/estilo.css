@@ -1,0 +1,25 @@
+.fondoAzul {
+    background-color: rgb(120, 207, 237);
+}
+
+.CLASEdiv {
+    background-color: rgb(32, 32, 190);
+    padding: 20px;
+    color: white;
+}
+
+.naranja {
+    background-color: rgb(255, 178, 35);
+    padding: 5px;
+    color: black;
+    border-radius: 20px;
+}
+
+.CLASEdiv2 {
+    margin: 25px;
+    padding: 15px;
+}
+
+#titulo {
+    color: red;
+}

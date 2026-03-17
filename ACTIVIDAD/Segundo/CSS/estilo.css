@@ -1,0 +1,16 @@
+.DIVclase {
+    background-color: rgb(154, 213, 34);
+    padding: 20px;
+    color: white;
+}
+
+.verde {
+    background-color: white;
+    padding: 6px;
+    border-radius: 20px;
+    color: rgb(154, 213, 34);
+}
+
+.DIVclase2{
+    margin: 50px;
+}

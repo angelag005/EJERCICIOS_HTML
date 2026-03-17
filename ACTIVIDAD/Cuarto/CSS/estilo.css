@@ -1,0 +1,21 @@
+.clase1 {
+    background-color: blueviolet;
+    padding: 15px;
+    color: white;
+}
+
+.naranja {
+    background-color: rgb(240, 174, 50);
+    padding: 5px;
+    border-radius: 20px;
+    color: black;
+}
+
+.imagen {
+    margin: 25px;
+}
+
+img {
+    width: 100px;
+}
+

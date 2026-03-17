@@ -1,0 +1,15 @@
+.class-DIV {
+    background-color: rgb(52, 47, 47);
+    color: white;
+    padding: 20px;
+}
+
+.ROJO {
+    background-color: rgba(222, 38, 38, 0.962);
+    padding: 6px;
+    border-radius: 20px;
+}
+
+.class-DIV2 {
+    margin: 50px;
+}
